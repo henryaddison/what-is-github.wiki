@@ -12,11 +12,13 @@
 
 # To D0
 
-* What is VCS?
-* What is git?
-* What is GitHub?
-* Practice [[DEMO]]
-* Trial run through (find what props I need)
+1. What is VCS?
+1. What is git?
+1. What is GitHub?
+1. Practice [[DEMO]]
+1. Trial run through (find what props I need)
+1. Re-read slides
+1. Push built slides to gh-pages branch and check on github.io
 
 # Requirements
 
@@ -27,6 +29,7 @@
 * what-is-github repo open on browser on my laptop
 * local up-to-date download of sonnets repo on my laptop and open in Sublime
 * terminal window on my laptop set to sonnets repo
+* slides html file pushed to gh-pages
 
 # Sections
 
