@@ -1,13 +1,14 @@
 1. Introduction
-2. Definition
-3. What's coming
-4. What is VCS?
-5. What is git?
-6. What is GitHub?
-7. DEMO
-8. Interesting repos
-9. Q&A
-10. Thanks and end
+1. Definition
+1. What's coming
+1. What is VCS?
+1. What is git?
+1. What is GitHub?
+1. DEMO
+1. Interesting repos
+1. Q&A
+1. Thanks
+1. End
 
 
 ## Introduction
