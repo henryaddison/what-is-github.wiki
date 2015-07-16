@@ -1,4 +1,4 @@
-1. [Introduction](#Introduction)
+1. [Introduction](#introduction)
 1. Definition
 1. What's coming
 1. What is VCS?
