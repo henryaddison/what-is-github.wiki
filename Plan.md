@@ -62,5 +62,13 @@ Run them?
 DONE
 
 ## Q&A
+1 slide
+DONE
 
-## Thanks and end
+## Thanks 
+1 slide
+DONE
+
+## End
+1 slide
+DONE
