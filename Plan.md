@@ -12,27 +12,34 @@
 
 ## Introduction
 
-What is GitHub?
+What is GitHub? Simplest possible answer. It's a website.
 
-Simplest possible answer. It's a website.
+Done as much as possible for presentation directly on GitHub:
+* plan and slides for talk written on GitHub
+* slides hosted on GitHub
+* slides prettified by code shared on GitHub
 
 1 slide
+DONE
 
 ## Definition
 
-It's a Hub It's for git
+It's a Hub - it's for sharing
+It's for git - it's based on a version control system called git  
 
 1 slide
+DONE
 
 ## What's coming
 
 So what do I need to know to understand that Definition
 
 What is VCS?
-What is git
-Then finally What is GitHub
+What is git?
+Then finally What is GitHub?
 
 1 slide
+DONE
 
 ## What is VCS?
 
@@ -40,9 +47,19 @@ Then finally What is GitHub
 
 ## What is GitHub?
 
+2 slides
+
 ## DEMO
 
+[[DEMO]]
+
 ## Interesting repos
+
+Show them
+Run them?
+
+1 slide
+DONE
 
 ## Q&A
 
