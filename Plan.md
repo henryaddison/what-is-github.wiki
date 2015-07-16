@@ -70,7 +70,7 @@ A whole talk on it's own.
 
 Put simply it's for tracking changes to a files - whether that's changes by the same person over time or changes by lots of different people (and ensuring everyone's files look the same).
 
-Most of the time what people care about is the current best state of the file, to know the changes from the previous version (or two) and to know what changes I have made before sharing them. Plus want the piece of mind knowing that can view and undo all other changes if want to.
+Most of the time what people care about is the current "good" state of a file, to know the changes from the previous version (or two), a copy of the file to work with on the computer in your hands and to know what changes I have made before sharing them. Plus want the piece of mind knowing that can view and undo all other changes if want to.
 
 A commit is a set of changes that you want to keep once you are happy with them.
 
