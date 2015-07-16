@@ -10,7 +10,7 @@
 1. Thanks
 1. End
 
-# To D0
+# To Do
 
 1. What is VCS?
 1. What is git?
