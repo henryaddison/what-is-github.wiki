@@ -66,9 +66,31 @@ DONE
 
 ## What is VCS?
 
+A whole talk on it's own.
+
+Put simply it's for tracking changes to a files - whether that's changes by the same person over time or changes by lots of different people (and ensuring everyone's files look the same).
+
+Most of the time what people care about is the current best state of the file, to know the changes from the previous version (or two) and to know what changes I have made before sharing them. Plus want the piece of mind knowing that can view and undo all other changes if want to.
+
+A commit is a set of changes that you want to keep once you are happy with them.
+
+1 slide
+
 ## What is git?
 
+How it works or how to use it are both whole talks on their own.
+
+Distributed - so everyone has a copy, no central "correct" copy. Doesn't **require** a central server to keep track of my own changes (useful e.g. on the plane).
+
+One of the very clever thing git occurs when I make some changes to some files and X makes some changes to some files. Git makes it easy to swap these changes and then usually works out how to apply them (so my changes on X's copy and X's changes on my copy) without extra help (sometimes it needs a hand) so we both end up with identical looking files.
+
+1 slide
+
 ## What is GitHub?
+
+Slide 1: solve the sharing problem - much easier to have a central location to share and one less likely to succumb to failed hardware or human failures.
+
+Slide 2: some of all the other things GitHub can do.
 
 2 slides
 
