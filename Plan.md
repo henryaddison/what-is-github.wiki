@@ -11,6 +11,18 @@
 1. End
 
 
+# Requirements
+
+* another laptop with a GitHub account and browser (Matt's)
+* my laptop
+* web page with sonnet reviews to hand on my laptop
+* sonnets repo open on browser on my laptop
+* what-is-github repo open on browser on my laptop
+* local up-to-date download of sonnets repo on my laptop and open in Sublime
+* terminal window on my laptop set to sonnets repo
+
+# Sections
+
 ## Introduction
 
 What is GitHub? Simplest possible answer. It's a website.
@@ -53,6 +65,8 @@ DONE
 ## DEMO
 
 [[DEMO]]
+1 slide, 1 wiki page
+DONE
 
 ## Interesting repos
 
