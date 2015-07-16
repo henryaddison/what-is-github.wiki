@@ -10,6 +10,13 @@
 1. Thanks
 1. End
 
+# To D0
+
+* What is VCS?
+* What is git?
+* What is GitHub?
+* Practice [[DEMO]]
+* Trial run through (find what props I need)
 
 # Requirements
 
