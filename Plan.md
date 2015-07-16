@@ -12,10 +12,10 @@
 
 # To Do
 
-1. What is VCS?
-1. What is git?
-1. What is GitHub?
-1. Practice [[DEMO]]
+1. [What is VCS?](#what-is-vcs)
+1. [What is git?](#what-is-git)
+1. [What is GitHub?](#what-is-github)
+1. Practice [DEMO](#demo)
 1. Trial run through (find what props I need)
 1. Re-read slides
 1. Push built slides to gh-pages branch and check on github.io
