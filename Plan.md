@@ -1,14 +1,14 @@
 1. [Introduction](#introduction)
 1. [Definition](#definition)
 1. [What's coming](#whats-coming)
-1. [What is VCS?]
-1. [What is git?]
-1. [What is GitHub?]
-1. [DEMO]
-1. [Interesting repos]
-1. [Q&A]
-1. [Thanks]
-1. [End]
+1. [What is VCS?](#what-is-vcs)
+1. [What is git?](#what-is-git)
+1. [What is GitHub?](#what-is-github)
+1. [DEMO](#demo)
+1. [Interesting repos](#interesting-repos)
+1. [Q&A](#qa)
+1. [Thanks](#thanks)
+1. [End](#end)
 
 # To Do
 
