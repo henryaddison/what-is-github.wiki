@@ -12,11 +12,9 @@
 
 # To Do
 
-1. [What is VCS?](#what-is-vcs)
-1. [What is git?](#what-is-git)
-1. [What is GitHub?](#what-is-github)
-1. Practice [DEMO](#demo)
-1. Trial run through (find what props I need)
+
+1. [What is GitHub?](#what-is-github) - slide 1 does not fit on page
+1. Clean up master from practice [DEMO](#demo)
 1. Re-read slides
 1. Push built slides to gh-pages branch and check on github.io
 
@@ -30,6 +28,7 @@
 * local up-to-date download of sonnets repo on my laptop and open in Sublime
 * terminal window on my laptop set to sonnets repo
 * slides html file pushed to gh-pages
+* iPad with notes from plan
 
 # Sections
 
@@ -75,6 +74,7 @@ Most of the time what people care about is the current "good" state of a file, t
 A commit is a set of changes that you want to keep once you are happy with them.
 
 1 slide
+DONE
 
 ## What is git?
 
@@ -85,6 +85,7 @@ Distributed - so everyone has a copy, no central "correct" copy. Doesn't **requi
 One of the very clever thing git occurs when I make some changes to some files and X makes some changes to some files. Git makes it easy to swap these changes and then usually works out how to apply them (so my changes on X's copy and X's changes on my copy) without extra help (sometimes it needs a hand) so we both end up with identical looking files.
 
 1 slide
+DONE
 
 ## What is GitHub?
 
