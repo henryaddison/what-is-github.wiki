@@ -14,7 +14,6 @@
 
 
 1. [What is GitHub?](#what-is-github) - slide 1 does not fit on page
-1. Clean up master from practice [DEMO](#demo)
 1. Re-read slides
 1. Push built slides to gh-pages branch and check on github.io
 
