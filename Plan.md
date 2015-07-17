@@ -16,7 +16,7 @@
 
 * another laptop with a GitHub account and browser (Matt's)
 * my laptop
-* web page with sonnet reviews to hand on my laptop and Matt's
+* web page with [sonnet reviews](http://www.lrb.co.uk/v20/n02/tom-paulin/in-the-workshop) to hand on my laptop and Matt's
 * sonnets repo open on browser on my laptop and Matt's
 * what-is-github repo open on browser on my laptop and Matt's
 * local up-to-date download of sonnets repo on my laptop and open in Sublime
