@@ -12,18 +12,13 @@
 
 # To Do
 
-
-1. [What is GitHub?](#what-is-github) - slide 1 does not fit on page
-1. Re-read slides
-1. Push built slides to gh-pages branch and check on github.io
-
 # Requirements
 
 * another laptop with a GitHub account and browser (Matt's)
 * my laptop
-* web page with sonnet reviews to hand on my laptop
-* sonnets repo open on browser on my laptop
-* what-is-github repo open on browser on my laptop
+* web page with sonnet reviews to hand on my laptop and Matt's
+* sonnets repo open on browser on my laptop and Matt's
+* what-is-github repo open on browser on my laptop and Matt's
 * local up-to-date download of sonnets repo on my laptop and open in Sublime
 * terminal window on my laptop set to sonnets repo
 * slides html file pushed to gh-pages
